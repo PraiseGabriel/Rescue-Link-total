@@ -1,0 +1,9 @@
+{
+  "name": "RescueLink",
+  "description": "Fast, offline-capable emergency reporting PWA for citizens in Uyo, Akwa Ibom State, Nigeria.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
